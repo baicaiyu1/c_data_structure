@@ -178,7 +178,7 @@ gcc -std=c17 -Wall -Wextra -g -finput-charset=UTF-8 -fexec-charset=GBK \
  * 文件名：04_linklist_create.c
  * 本文件干什么：演示单链表的两种建表方法——头插法和尾插法
  * 对应讲义：第 2 章 2.3 节
- * 怎么运行：gcc -std=c17 -Wall 04_linklist_create.c -o demo && demo
+ * 怎么运行：gcc -std=c17 -Wall -fexec-charset=GBK 04_linklist_create.c -o demo && demo
  * 你会看到：先打印头插法建出来的链表（顺序是反的），
  *           再打印尾插法建出来的链表（顺序和输入一致）
  * ============================================================ */
